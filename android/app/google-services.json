@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "21390866065",
+    "firebase_url": "https://skripsi-pengumpulan-data-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "skripsi-pengumpulan-data",
+    "storage_bucket": "skripsi-pengumpulan-data.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:21390866065:android:94aeee2b0dddd2b5353130",
+        "android_client_info": {
+          "package_name": "com.namakamu.wongponik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0i0fW-9gMT8ydVt3Wr5wfmQTuuO7ZCY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
